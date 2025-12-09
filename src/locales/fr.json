@@ -1,0 +1,13 @@
+{
+  "title": "Utilisateurs",
+  "search_placeholder": "Rechercher par nom...",
+  "pagination_previous": "Précédent",
+  "pagination_next": "Suivant",
+  "name": "Nom",
+  "username": "Nom d'utilisateur",
+  "email": "Courriel",
+  "phone": "Téléphone",
+  "company": "Entreprise",
+  "city": "Ville",
+  "website": "Site web"
+}
